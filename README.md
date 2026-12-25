@@ -1,4 +1,5 @@
 <!-- header -->
+<img width="100%" src="https://raw.githubusercontent.com/EagleEye-xdata/EagleEye-xdata/main/assets/cyber-eagle-banner.png" alt="Neon cyan and violet cyber eagle banner" />
 <img width="100%" src="https://raw.githubusercontent.com/EagleEye-xdata/EagleEye-xdata/main/assets/banner.svg" alt="Sparsh Poddar — Security, AI/ML, Software Builder" />
 
 <!-- typing -->
@@ -101,10 +102,18 @@
 </p>
 <p align="center"><a href="https://eagleeye-xdata.github.io/EagleEye-xdata/">Explore the interactive contribution dashboard →</a></p>
 
-<!-- cyber-snake -->
-## 🐍 Cyber contribution snake
+<!-- contribution-activity -->
+## 👾 Contribution activity
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/EagleEye-xdata/EagleEye-xdata/output/pacman-contribution-graph-dark.svg" />
+  <img width="100%" src="https://raw.githubusercontent.com/EagleEye-xdata/EagleEye-xdata/output/pacman-contribution-graph.svg" alt="Animated Pac-Man moving through Sparsh's GitHub contributions" />
+</picture>
+
+<details><summary>🐍 Cyber contribution snake</summary>
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/EagleEye-xdata/EagleEye-xdata/7880b95b690f6f7d8bf70ca95547011361efa930/github-snake-cyber.svg" />
   <img width="100%" src="https://raw.githubusercontent.com/EagleEye-xdata/EagleEye-xdata/7880b95b690f6f7d8bf70ca95547011361efa930/github-snake-light.svg" alt="Animated neon-cyan snake moving through Sparsh's GitHub contribution grid" />
 </picture>
+</details>

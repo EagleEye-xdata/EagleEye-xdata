@@ -36,6 +36,11 @@ jobs:
             dist/github-snake-cyber.svg?palette=github-dark&color_snake=%2300F0FF&color_dots=%23161b22,%230b3d2e,%23006d32,%2300a84f,%2339FF14
       - name: Crop the snake progress track
         run: python .github/scripts/clean_snake_svg.py dist/github-snake-light.svg dist/github-snake-cyber.svg
+      - name: Generate Pac-Man contribution graph
+        uses: abozanona/pacman-contribution-graph@bc7765a57df09cd9ad4fafa082319d91fbc6bd68
+        with:
+          github_user_name: EagleEye-xdata
+          games: pacman
       - name: Generate self-hosted analytics cards
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
