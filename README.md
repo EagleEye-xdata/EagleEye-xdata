@@ -1,6 +1,5 @@
 <!-- header -->
-<img width="100%" src="https://raw.githubusercontent.com/EagleEye-xdata/EagleEye-xdata/main/assets/cyber-eagle-banner.png" alt="Neon cyan and violet cyber eagle banner" />
-<img width="100%" src="https://raw.githubusercontent.com/EagleEye-xdata/EagleEye-xdata/main/assets/banner.svg" alt="Sparsh Poddar — Security, AI/ML, Software Builder" />
+<img width="100%" src="https://raw.githubusercontent.com/EagleEye-xdata/EagleEye-xdata/main/assets/cyber-eagle-title.png" alt="Sparsh Poddar — Security, AI/ML, Builder, with a neon cyber eagle" />
 
 <!-- typing -->
 <p align="center">
