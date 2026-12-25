@@ -12,7 +12,7 @@
 <!-- about -->
 <table>
   <tr>
-    <td width="200" align="center"><img src="https://github.com/EagleEye-xdata.png?size=200" width="160" alt="Sparsh Poddar's GitHub avatar" /></td>
+    <td width="200" align="center"><img src="https://raw.githubusercontent.com/EagleEye-xdata/EagleEye-xdata/main/assets/cyber-eagle-avatar.png" width="160" alt="Neon cyber eagle avatar" /></td>
     <td>
       <h2>Sparsh Poddar</h2>
       <p><strong>Security · AI/ML · Software Builder</strong></p>
@@ -110,10 +110,3 @@
   <img width="100%" src="https://raw.githubusercontent.com/EagleEye-xdata/EagleEye-xdata/08cdc35425d44fc7ead7b83cc4a67107844a09b7/pacman-contribution-graph.svg" alt="Animated Pac-Man moving through Sparsh's GitHub contributions" />
 </picture>
 
-<details><summary>🐍 Cyber contribution snake</summary>
-
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/EagleEye-xdata/EagleEye-xdata/08cdc35425d44fc7ead7b83cc4a67107844a09b7/github-snake-cyber.svg" />
-  <img width="100%" src="https://raw.githubusercontent.com/EagleEye-xdata/EagleEye-xdata/08cdc35425d44fc7ead7b83cc4a67107844a09b7/github-snake-light.svg" alt="Animated neon-cyan snake moving through Sparsh's GitHub contribution grid" />
-</picture>
-</details>
