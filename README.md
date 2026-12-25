@@ -12,7 +12,7 @@
 <!-- about -->
 <table>
   <tr>
-    <td width="200" align="center"><img src="https://raw.githubusercontent.com/EagleEye-xdata/EagleEye-xdata/main/assets/cyber-eagle-avatar.png" width="160" alt="Neon cyber eagle avatar" /></td>
+    <td width="200" align="center"><img src="https://raw.githubusercontent.com/EagleEye-xdata/EagleEye-xdata/main/assets/sparsh-cyber-portrait.png" width="160" alt="Cyber-style portrait of Sparsh Poddar" /></td>
     <td>
       <h2>Sparsh Poddar</h2>
       <p><strong>Security · AI/ML · Software Builder</strong></p>
