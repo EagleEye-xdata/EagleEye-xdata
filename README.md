@@ -9,19 +9,18 @@
 </p>
 
 <!-- about -->
-## $ cat about.txt
-
-```bash
-┌──(sparsh㉿eagleeye)-[~/profile]
-└─$ cat about.txt
-
-name        : Sparsh Poddar (he/him)
-timezone    : IST (UTC+5:30)
-focus       : AI security • prompt-injection defense • ML systems • full-stack tools
-learning    : secure LLM application design, applied ML, and systems engineering
-mission     : turn useful AI ideas into secure, reliable developer tools
-contact     : sparshpoddar9@gmail.com
-```
+<table>
+  <tr>
+    <td width="200" align="center"><img src="https://github.com/EagleEye-xdata.png?size=200" width="160" alt="Sparsh Poddar's GitHub avatar" /></td>
+    <td>
+      <h2>Sparsh Poddar</h2>
+      <p><strong>Security · AI/ML · Software Builder</strong></p>
+      <p>Building secure AI systems and practical developer tools, with a focus on prompt-injection defense, machine learning, and full-stack engineering.</p>
+      <p><code>AI security</code> &nbsp; <code>ML systems</code> &nbsp; <code>Full-stack tools</code></p>
+      <p>IST (UTC+5:30) · he/him</p>
+    </td>
+  </tr>
+</table>
 
 <!-- social -->
 <p align="center">
@@ -57,7 +56,22 @@ contact     : sparshpoddar9@gmail.com
 </table>
 
 <!-- featured-work -->
-## ✨ Featured work
+## ✨ Selected engineering work
+
+<table>
+  <tr>
+    <td width="50%" valign="top"><h3>🛡️ Sentinel</h3><p>Prompt-injection security testing for authorized AI applications.</p><p><code>Python</code> · <code>AI Security</code></p><a href="https://github.com/EagleEye-xdata/sentinel">Explore repository →</a></td>
+    <td width="50%" valign="top"><h3>📊 Model Drift Watch</h3><p>Local-first feature drift checks for machine-learning datasets.</p><p><code>Python</code> · <code>ML Monitoring</code></p><a href="https://github.com/EagleEye-xdata/model-drift-watch">Explore repository →</a></td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top"><h3>🧠 KRONOS</h3><p>A JavaScript project in active development.</p><p><code>JavaScript</code></p><a href="https://github.com/EagleEye-xdata/KRONOS">Explore repository →</a></td>
+    <td width="50%" valign="top"><h3>📊 DSA Visualizer</h3><p>Interactive data structures and algorithms visualizer.</p><p><code>Flask</code> · <code>JavaScript</code></p><a href="https://github.com/EagleEye-xdata/DSA_Visualizer">Explore repository →</a></td>
+  </tr>
+</table>
+
+<details>
+<summary><strong>More projects</strong></summary>
+<br />
 
 | Project | What it is | Stack |
 | :-- | :-- | :-- |
@@ -67,6 +81,8 @@ contact     : sparshpoddar9@gmail.com
 | [🎙️ Vox Guard](https://github.com/EagleEye-xdata/Vox_Gaurd) | Voice-focused project built with Go. | ![Go](https://img.shields.io/badge/Go-00F0FF?style=flat-square&logo=go&logoColor=0D1117) |
 | [🤖 ML Projects](https://github.com/EagleEye-xdata/ML_Projects) | A collection of machine-learning explorations. | ![Python](https://img.shields.io/badge/Python-00F0FF?style=flat-square&logo=python&logoColor=0D1117) ![Jupyter](https://img.shields.io/badge/Jupyter-A855F7?style=flat-square&logo=jupyter&logoColor=0D1117) |
 | [📄 AI Resume Builder](https://github.com/EagleEye-xdata/ai-resume-builder) | AI-assisted resume-building project. | ![TypeScript](https://img.shields.io/badge/TypeScript-00F0FF?style=flat-square&logo=typescript&logoColor=0D1117) |
+
+</details>
 
 <!-- analytics -->
 ## 📈 GitHub analytics
