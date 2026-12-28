@@ -56,11 +56,25 @@
 </table>
 
 <!-- featured-work -->
-## ✨ Selected engineering work
+## 📌 Pinned projects
 
 <table>
   <tr>
+    <td width="50%" valign="top"><h3>💳 Mandate</h3><p>Checks payment requests from AI agents against signed permissions and risk rules.</p><p><code>Java</code> · <code>Spring Boot</code></p><a href="https://github.com/EagleEye-xdata/mandate">Explore repository →</a></td>
     <td width="50%" valign="top"><h3>🛡️ Sentinel</h3><p>Prompt-injection security testing for authorized AI applications.</p><p><code>Python</code> · <code>AI Security</code></p><a href="https://github.com/EagleEye-xdata/sentinel">Explore repository →</a></td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top"><h3>🎙️ VoxGuard</h3><p>Detects deepfake voices and flags suspected fraud during financial calls.</p><p><code>Go</code> · <code>Voice Security</code></p><a href="https://github.com/EagleEye-xdata/Vox_Gaurd">Explore repository →</a></td>
+    <td width="50%" valign="top"><h3>🗳️ EventHorizon · Hacksrm7.0</h3><p>Lets communities run votes and verify results using smart contracts.</p><p><code>TypeScript</code> · <code>Web3</code></p><a href="https://github.com/Abhi-0888/Hacksrm7.0">Explore repository →</a></td>
+  </tr>
+</table>
+
+<details>
+<summary><strong>More projects</strong></summary>
+
+<table>
+  <tr>
+    <td width="50%" valign="top"><h3>📉 Drawdown</h3><p>Estimates portfolio losses and identifies which holdings contribute most to risk.</p><p><code>Python</code> · <code>Portfolio Risk</code></p><a href="https://github.com/EagleEye-xdata/drawdown">Explore repository →</a></td>
     <td width="50%" valign="top"><h3>📊 Model Drift Watch</h3><p>Local-first feature drift checks for machine-learning datasets.</p><p><code>Python</code> · <code>ML Monitoring</code></p><a href="https://github.com/EagleEye-xdata/model-drift-watch">Explore repository →</a></td>
   </tr>
   <tr>
@@ -68,19 +82,6 @@
     <td width="50%" valign="top"><h3>📊 DSA Visualizer</h3><p>Interactive data structures and algorithms visualizer.</p><p><code>Flask</code> · <code>JavaScript</code></p><a href="https://github.com/EagleEye-xdata/DSA_Visualizer">Explore repository →</a></td>
   </tr>
 </table>
-
-<details>
-<summary><strong>More projects</strong></summary>
-<br />
-
-| Project | What it is | Stack |
-| :-- | :-- | :-- |
-| [🛡️ sentinel](https://github.com/EagleEye-xdata/sentinel) | Prompt-injection security tester for authorized AI applications. | ![Python](https://img.shields.io/badge/Python-00F0FF?style=flat-square&logo=python&logoColor=0D1117) ![AI Security](https://img.shields.io/badge/AI_Security-A855F7?style=flat-square) |
-| [🧠 KRONOS](https://github.com/EagleEye-xdata/KRONOS) | JavaScript project in active development. | ![JavaScript](https://img.shields.io/badge/JavaScript-39FF14?style=flat-square&logo=javascript&logoColor=0D1117) |
-| [📊 DSA Visualizer](https://github.com/EagleEye-xdata/DSA_Visualizer) | Interactive visualizer for data structures and algorithms. | ![Flask](https://img.shields.io/badge/Flask-00F0FF?style=flat-square&logo=flask&logoColor=0D1117) ![JavaScript](https://img.shields.io/badge/JavaScript-39FF14?style=flat-square&logo=javascript&logoColor=0D1117) |
-| [🎙️ Vox Guard](https://github.com/EagleEye-xdata/Vox_Gaurd) | Voice-focused project built with Go. | ![Go](https://img.shields.io/badge/Go-00F0FF?style=flat-square&logo=go&logoColor=0D1117) |
-| [🤖 ML Projects](https://github.com/EagleEye-xdata/ML_Projects) | A collection of machine-learning explorations. | ![Python](https://img.shields.io/badge/Python-00F0FF?style=flat-square&logo=python&logoColor=0D1117) ![Jupyter](https://img.shields.io/badge/Jupyter-A855F7?style=flat-square&logo=jupyter&logoColor=0D1117) |
-| [📄 AI Resume Builder](https://github.com/EagleEye-xdata/ai-resume-builder) | AI-assisted resume-building project. | ![TypeScript](https://img.shields.io/badge/TypeScript-00F0FF?style=flat-square&logo=typescript&logoColor=0D1117) |
 
 </details>
 
